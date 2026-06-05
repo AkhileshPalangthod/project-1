@@ -1,0 +1,155 @@
+Epic 1: Auth & Infrastructure
+Business Objective:
+Provide secure authentication, authorization, application hosting, environment management, and foundational platform services.
+Acceptance Criteria:
+•	Users can authenticate using email and password. 
+•	Role-based access control (Admin, Employee, Manager) is implemented. 
+•	Password reset functionality is available. 
+•	Development, QA, and Production environments exist. 
+•	Application deployment pipeline is automated. 
+•	Audit logging is enabled for authentication events. 
+•	Authentication APIs are secured. 
+•	Infrastructure documentation is completed. 
+Definition of Done:
+•	A user can securely log in, log out, reset passwords, and access only authorized resources through the UI and API. 
+________________________________________
+Epic 2: Employee Management
+Business Objective:
+Enable employers to maintain complete employee records from a centralized platform.
+Acceptance Criteria:
+•	Admin can create employee profiles. 
+•	Admin can view employee profiles. 
+•	Admin can update employee information. 
+•	Admin can soft-delete employees. 
+•	Search and filtering are available. 
+•	Employee work authorization data is stored. 
+•	Employee status tracking is available. 
+•	Employee records are accessible through UI and API. 
+Definition of Done:
+•	An administrator can create, read, update, search, and soft-delete employee records through both the UI and API. 
+________________________________________
+Epic 3: Offer Letters
+Business Objective:
+Automate creation, delivery, acceptance, and storage of offer letters.
+Acceptance Criteria:
+•	HR/Admin can generate offer letters from templates. 
+•	Salary and role information are dynamically populated. 
+•	Offer letters can be electronically signed. 
+•	Offer status tracking is available. 
+•	Signed offer letters are stored automatically. 
+•	Notification emails are generated. 
+•	Offer version history is retained. 
+Definition of Done:
+•	An administrator can generate, send, track, and store electronically signed offer letters. 
+________________________________________
+Epic 4: Employee Onboarding
+Business Objective:
+Provide a guided onboarding process based on employee work authorization requirements.
+Acceptance Criteria:
+•	Onboarding workflow starts automatically after offer acceptance. 
+•	System identifies required documents based on visa/work authorization type. 
+•	Employees receive onboarding notifications. 
+•	Progress tracking is visible. 
+•	Missing documents generate reminders. 
+•	Completion status is tracked. 
+•	Employer dashboard displays onboarding status. 
+Definition of Done:
+•	An employee can complete onboarding and submit all required documents based on their employment authorization type. 
+________________________________________
+Epic 5: Document Management
+Business Objective:
+Centralize employee document collection, storage, retrieval, and compliance tracking.
+Acceptance Criteria:
+•	Employees can upload documents. 
+•	Employers can review documents. 
+•	Document approval workflow exists. 
+•	Version history is maintained. 
+•	Documents sync with cloud storage. 
+•	Document expiration dates are tracked. 
+•	Access permissions are enforced. 
+•	Document audit logs are available. 
+Definition of Done:
+•	Employee documents are securely stored, organized, searchable, versioned, and accessible based on role permissions. 
+________________________________________
+Epic 6: Employer Dashboard
+Business Objective:
+Provide a unified operational dashboard for workforce visibility and management.
+Acceptance Criteria:
+•	Dashboard displays employee counts. 
+•	Dashboard displays onboarding status. 
+•	Dashboard displays document compliance status. 
+•	Dashboard displays payroll status. 
+•	Dashboard displays alerts and notifications. 
+•	Dashboard supports filtering and searching. 
+•	Dashboard loads within acceptable performance thresholds. 
+Definition of Done:
+•	Employers can view employee, onboarding, compliance, payroll, and operational status from a single dashboard. 
+________________________________________
+Epic 7: Payroll Management
+Business Objective:
+Manage employee compensation, payroll calculations, deductions, and tax support.
+Acceptance Criteria:
+•	Payroll profiles can be configured. 
+•	State and federal tax calculations are supported. 
+•	Employer-defined deductions can be configured. 
+•	Payroll preview functionality exists. 
+•	Payroll history is maintained. 
+•	Payroll reports can be generated. 
+•	Payroll exports are available. 
+•	Payroll audit logs are retained. 
+Definition of Done:
+•	Employers can calculate, review, approve, and track payroll through the platform. 
+________________________________________
+Epic 8: Employee Portal
+Business Objective:
+Provide employees secure self-service access to employment information.
+Acceptance Criteria:
+•	Employees can log in securely. 
+•	Employees can view profile information. 
+•	Employees can download documents. 
+•	Employees can view payroll information. 
+•	Employees can update allowable personal information. 
+•	Employees can monitor onboarding status. 
+•	Employees receive notifications. 
+Definition of Done:
+•	Employees can securely access and manage their employment-related information through a dedicated portal. 
+________________________________________
+Epic 9: SaaS / Multi-Tenant Platform
+Business Objective:
+Support multiple employers using a shared PeopleLedger platform while maintaining strict data isolation.
+Acceptance Criteria:
+•	Tenant creation process exists. 
+•	Data isolation is enforced. 
+•	Tenant-specific branding is supported. 
+•	Tenant-specific user management is available. 
+•	Tenant-specific configuration settings exist. 
+•	Audit logging includes tenant context. 
+•	Cross-tenant access is prevented. 
+Definition of Done:
+•	Multiple companies can operate independently within the platform without visibility into each other's data. 
+________________________________________
+Requirements Walkthrough Meeting
+Meeting Title
+PeopleLedger Sprint 1 Requirements Walkthrough
+Attendees
+•	CEO / Product Owner 
+•	Project Management Specialist 
+•	Software Developer 1 
+•	Software Developer 2 
+•	Software Developer 3 
+•	Software Developer 4 
+•	DevOps Engineer 
+•	Data Engineer 
+•	Data Analyst 1 
+•	Data Analyst 2 
+•	AI Specialist 
+•	Financial Systems Analyst 
+Agenda
+1.	Product Vision Review 
+2.	Business Goals 
+3.	Epic Review 
+4.	Architecture Overview 
+5.	Team Responsibilities 
+6.	Sprint Planning Preparation 
+7.	Risks and Dependencies 
+
